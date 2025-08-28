@@ -1,7 +1,8 @@
 {
-  "*.ts": ["nx affected:lint --fix --files", "eslint --fix"],
-  "*.tsx": ["nx affected:lint --fix --files", "eslint --fix"],
-  "*.js": ["nx affected:lint --fix --files", "eslint --fix"],
-  "*.jsx": ["nx affected:lint --fix --files", "eslint --fix"],
-  "*": ["prettier --write"]
+  "*.ts": ["eslint --fix"],
+  "*.tsx": ["eslint --fix"],
+  "*.js": ["eslint --fix"],
+  "*.jsx": ["eslint --fix"],
+  "*.{json,md,yml,yaml}": ["prettier --write"],
+  "*.{ts,tsx,js,jsx}": ["prettier --write"]
 }
