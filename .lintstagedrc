@@ -1,4 +1,7 @@
 {
-  "*.ts": ["nx affected:lint --fix --files"],
-  "*": ["nx format:write --files"]
+  "*.ts": ["nx affected:lint --fix --files", "eslint --fix"],
+  "*.tsx": ["nx affected:lint --fix --files", "eslint --fix"],
+  "*.js": ["nx affected:lint --fix --files", "eslint --fix"],
+  "*.jsx": ["nx affected:lint --fix --files", "eslint --fix"],
+  "*": ["prettier --write"]
 }
