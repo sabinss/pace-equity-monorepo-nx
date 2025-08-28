@@ -8,3 +8,15 @@ Note: You make changes → Try to commit → Magic happens → Code gets cleaned
 ## Config setup for reading .env file
 
 - npm i --save @nestjs/config
+
+## Authentication setup
+
+- npm i @nestjs/jwt --save
+- npm i @types/bcrypt -D
+- nest g module iam
+- nest g service iam/hashing
+- nest g service iam/hashing/bcrypt --flat
+- nest g service iam/authentication
+- nest g class iam/authentication/dto/sign-in.dto --no-spec
+- nest g class iam/authentication/dto/sign-up.dto --no-spec
+- npm i class-validator class-transformer
