@@ -23,6 +23,8 @@ export default [
           ],
         },
       ],
+      'no-var': 'error',
+      'no-console': ['warn', { allow: ['warn', 'error'] }],
     },
   },
   {
