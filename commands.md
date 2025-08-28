@@ -12,3 +12,4 @@ nx serve auth
 ## commands
 
 nx generate @nx/js:library
+npx nx g @nx/nest:application <app-name> = generate new server
