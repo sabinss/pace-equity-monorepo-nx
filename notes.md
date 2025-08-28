@@ -4,3 +4,7 @@
 - initizlize husky with npx husky init
 
 Note: You make changes → Try to commit → Magic happens → Code gets cleaned → Commit succeeds
+
+## Config setup for reading .env file
+
+- npm i --save @nestjs/config
