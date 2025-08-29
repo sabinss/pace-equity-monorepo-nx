@@ -20,3 +20,8 @@ Note: You make changes → Try to commit → Magic happens → Code gets cleaned
 - nest g class iam/authentication/dto/sign-in.dto --no-spec
 - nest g class iam/authentication/dto/sign-up.dto --no-spec
 - npm i class-validator class-transformer
+
+## JWT setup
+
+- npm i @nestjs/jwt
+  Note: To get strong secret key , generate from https://randomkeygen.com/

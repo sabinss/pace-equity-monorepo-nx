@@ -2,11 +2,13 @@ import { Injectable, UnauthorizedException } from '@nestjs/common';
 import { PrismaService } from '../../app/prisma/prisma.service';
 // import { HashingService } from '../hashing/hashing.service';
 import { SignInDto } from './dto/sign-in.dto/sign-in.dto';
+import { JwtService } from '@nestjs/jwt';
 
 @Injectable()
 export class AuthenticationService {
   constructor(
-    private readonly _prisma: PrismaService // private readonly _hashingService: HashingService
+    private readonly _prisma: PrismaService, // private readonly _hashingService: HashingService
+    private readonly _jwtService: JwtService
   ) {}
 
   async signIn(signInDto: SignInDto) {
